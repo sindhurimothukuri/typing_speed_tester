@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Typing Test Result</h1>
+
+    <p><b>WPM:</b> {{ result.wpm }}</p>
+    <p><b>CPM:</b> {{ result.cpm }}</p>
+    <p><b>Accuracy:</b> {{ result.accuracy }}%</p>
+    <p><b>Total Errors:</b> {{ result.total_errors }}</p>
+
+    <hr>
+
+    <p><b>Mode:</b> {{ result.mode }}</p>
+    <p><b>Difficulty:</b> {{ result.difficulty }}</p>
+    <p><b>Time Mode:</b> {{ result.time_mode }} sec</p>
+    <p><b>Date:</b> {{ result.timestamp }}</p>
+
+    <hr>
+
+    <a href="/">Go Home</a> |
+    <a href="/start_test">Start New Test</a> |
+    <a href="/history">View History</a>
+</body>
+</html>

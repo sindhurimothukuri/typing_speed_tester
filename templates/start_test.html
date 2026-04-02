@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Start Typing Test</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Start Typing Test</h1>
+
+    <form method="POST" action="/start_test">
+
+        <label>Mode:</label>
+        <select name="mode">
+            <option>Paragraph Mode</option>
+            <option>Random Words Mode</option>
+        </select>
+
+        <br><br>
+
+        <label>Difficulty:</label>
+        <select name="difficulty">
+            <option>Easy</option>
+            <option>Medium</option>
+            <option>Hard</option>
+        </select>
+
+        <br><br>
+
+        <label>Duration:</label>
+        <select name="duration">
+            <option value="15">15</option>
+            <option value="30">30</option>
+            <option value="60">60</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Start Test</button>
+
+    </form>
+
+    <br>
+    <a href="/">Back</a>
+</body>
+</html>

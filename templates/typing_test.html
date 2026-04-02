@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Typing Test</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <script>
+        let startTime;
+
+        function startTimer() {
+            startTime = new Date().getTime();
+        }
+
+        function stopTimer() {
+            let endTime = new Date().getTime();
+            let seconds = (endTime - startTime) / 1000;
+            document.getElementById("time_taken").value = seconds;
+        }
+    </script>
+
+</head>
+<body onload="startTimer()">
+
+    <h1>Typing Test</h1>
+
+    <p><b>Mode:</b> {{ mode }}</p>
+    <p><b>Difficulty:</b> {{ difficulty }}</p>
+    <p><b>Duration:</b> {{ duration }} seconds</p>
+
+    <hr>
+
+    <h3>Type This Text:</h3>
+    <p style="border:1px solid black; padding:10px;">
+        {{ original_text }}
+    </p>
+
+    <form method="POST" action="/submit_test" onsubmit="stopTimer()">
+
+        <input type="hidden" name="original_text" value="{{ original_text }}">
+        <input type="hidden" name="mode" value="{{ mode }}">
+        <input type="hidden" name="difficulty" value="{{ difficulty }}">
+        <input type="hidden" name="duration" value="{{ duration }}">
+        <input type="hidden" id="time_taken" name="time_taken">
+
+        <textarea name="typed_text" rows="8" cols="80" placeholder="Start typing here..." required></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit Test</button>
+
+    </form>
+
+</body>
+</html>

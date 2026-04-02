@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>User Profile</h1>
+
+    <p><b>Name:</b> {{ stats.name }}</p>
+    <p><b>Best WPM:</b> {{ stats.best_wpm }}</p>
+    <p><b>Best Accuracy:</b> {{ stats.best_accuracy }}%</p>
+    <p><b>Rank:</b> {{ stats.rank }}</p>
+
+    <p><b>Badges:</b>
+        {% if stats.badges %}
+            {{ stats.badges | join(", ") }}
+        {% else %}
+            None
+        {% endif %}
+    </p>
+
+    <br>
+    <a href="/">Back</a>
+</body>
+</html>

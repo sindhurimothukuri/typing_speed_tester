@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Typing Speed Tester</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>TYPING SPEED TESTER</h1>
+    <h2>Welcome, {{ stats.name }} 👋</h2>
+
+    <form action="/setname" method="POST">
+        <input type="text" name="name" placeholder="Enter your name">
+        <button type="submit">Save Name</button>
+    </form>
+
+    <hr>
+
+    <h3>Profile Stats</h3>
+    <p><b>Best WPM:</b> {{ stats.best_wpm }}</p>
+    <p><b>Best Accuracy:</b> {{ stats.best_accuracy }}%</p>
+    <p><b>Rank:</b> {{ stats.rank }}</p>
+    <p><b>Badges:</b>
+        {% if stats.badges %}
+            {{ stats.badges | join(", ") }}
+        {% else %}
+            None
+        {% endif %}
+    </p>
+
+    <hr>
+
+    <h3>Menu</h3>
+    <a href="/start_test">Start Typing Test</a><br><br>
+    <a href="/profile">View Profile</a><br><br>
+    <a href="/history">View History</a><br><br>
+    <a href="/weakkeys">Weak Key Report</a><br><br>
+    <a href="/reset_history">Reset History</a><br><br>
+</body>
+</html>

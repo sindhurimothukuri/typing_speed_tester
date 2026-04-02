@@ -1,0 +1,86 @@
+[
+    {
+        "wpm": 23.61,
+        "cpm": 125.95,
+        "accuracy": 88.89,
+        "correct_words": 8,
+        "wrong_words": 1,
+        "total_errors": 1,
+        "mode": "Paragraph Mode",
+        "difficulty": "Easy",
+        "time_mode": 15,
+        "timestamp": "2026-04-02 11:53:20"
+    },
+    {
+        "wpm": 7.96,
+        "cpm": 63.72,
+        "accuracy": 0.0,
+        "correct_words": 0,
+        "wrong_words": 1,
+        "total_errors": 1,
+        "mode": "Random Words Mode",
+        "difficulty": "Easy",
+        "time_mode": 15,
+        "timestamp": "2026-04-02 12:20:38"
+    },
+    {
+        "wpm": 12.4,
+        "cpm": 24.79,
+        "accuracy": 0.0,
+        "correct_words": 0,
+        "wrong_words": 1,
+        "total_errors": 1,
+        "mode": "Paragraph Mode",
+        "difficulty": "Easy",
+        "time_mode": 15,
+        "timestamp": "2026-04-02 12:37:42"
+    },
+    {
+        "wpm": 10.11,
+        "cpm": 20.23,
+        "accuracy": 0.0,
+        "correct_words": 0,
+        "wrong_words": 1,
+        "total_errors": 1,
+        "mode": "Paragraph Mode",
+        "difficulty": "Easy",
+        "time_mode": 15,
+        "timestamp": "2026-04-02 12:44:26"
+    },
+    {
+        "wpm": 8.61,
+        "cpm": 44.03,
+        "accuracy": 88.89,
+        "correct_words": 8,
+        "wrong_words": 1,
+        "total_errors": 1,
+        "mode": "Paragraph Mode",
+        "difficulty": "Easy",
+        "time_mode": 15,
+        "timestamp": "2026-04-02 12:50:00"
+    },
+    {
+        "wpm": 11.18,
+        "cpm": 59.62,
+        "accuracy": 88.89,
+        "correct_words": 8,
+        "wrong_words": 1,
+        "total_errors": 1,
+        "mode": "Paragraph Mode",
+        "difficulty": "Easy",
+        "time_mode": 30,
+        "timestamp": "2026-04-02 12:51:18"
+    },
+    {
+        "wpm": 14.38,
+        "cpm": 75.08,
+        "accuracy": 88.89,
+        "correct_words": 8,
+        "wrong_words": 1,
+        "total_errors": 1,
+        "mode": "Paragraph Mode",
+        "difficulty": "Easy",
+        "time_mode": 15,
+        "timestamp": "2026-04-02 13:55:22"
+    }
+]

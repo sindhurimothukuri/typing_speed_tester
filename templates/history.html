@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Typing Test History</h1>
+
+    {% if history %}
+        <ul>
+        {% for test in history %}
+            <li>
+                <b>Date:</b> {{ test.timestamp }} <br>
+                <b>Mode:</b> {{ test.mode }} |
+                <b>Difficulty:</b> {{ test.difficulty }} |
+                <b>Time:</b> {{ test.time_mode }} sec <br>
+                <b>WPM:</b> {{ test.wpm }} |
+                <b>Accuracy:</b> {{ test.accuracy }}% |
+                <b>Errors:</b> {{ test.total_errors }}
+                <hr>
+            </li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>No history found.</p>
+    {% endif %}
+
+    <br>
+    <a href="/">Back</a>
+</body>
+</html>
